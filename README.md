@@ -21,11 +21,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🎨 | **Decal** | DBuffer 기반 Decal Pass, Normal DBuffer(MRT), Fade, Show Flag · Stat |
-| 📽️ | **Projected Decal** | SSD(Screen Space Decal) 전환, 각도 리젝션, 스켈레탈 메시 지원 |
-| ✨ | **기타** | Additive Decal, Fake Spot Light, 데칼 프러스텀 컬링, 스트레스 테스트 씬 |
+| 🎨 | **Decal** | DBuffer 기⁠반 Decal Pass, Normal DBuffer(MRT), Fade, Show Flag · Stat |
+| 📽️ | **Projected Decal** | SSD(Screen Space Decal) 전⁠환, 각⁠도 리⁠젝⁠션, 스⁠켈⁠레⁠탈 메⁠시 지⁠원 |
+| ✨ | **기⁠타** | Additive Decal, Fake Spot Light, 데⁠칼 프⁠러⁠스⁠텀 컬⁠링, 스⁠트⁠레⁠스 테⁠스⁠트 씬 |
 
 > 📂 **주요 파일:** `DecalRenderer.*`, `DecalSceneProxy.*`, `DecalComponent.*`, `DecalShader.hlsl`
 
@@ -51,9 +51,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| chsportfor, minkyole, bigeaglesman | 14개 (merge 제외) |
+| chsportfor, minkyole, bigeaglesman | 14개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week10/releases/tag/v1.0)
 
