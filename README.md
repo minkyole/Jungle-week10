@@ -33,7 +33,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[Depth · GBuffer] --> B[데칼 박스 프러스텀 컬링]
     B --> C[깊이로 월드 위치 복원<br/>데칼 공간 투영]
     C --> D[각도 리젝션 · Fade]
