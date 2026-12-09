@@ -34,11 +34,11 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[Depth · GBuffer] --> B[데칼 박스 프러스텀 컬링]
-    B --> C[깊이로 월드 위치 복원<br/>데칼 공간 투영]
-    C --> D[각도 리젝션 · Fade]
-    D --> E[DBuffer 기록<br/>Color · Normal MRT]
-    E --> F[라이팅 패스에서 합성]
+    A[Depth ·<br/>GBuffer] --> B[데칼 박스<br/>프러스텀 컬링]
+    B --> C[깊이로 월드<br/>위치 복원<br/>데칼 공간 투영]
+    C --> D[각도 리젝션 ·<br/>Fade]
+    D --> E[DBuffer 기록<br/>Color · Normal<br/>MRT]
+    E --> F[라이팅<br/>패스에서 합성]
 ```
 
 ## 🚀 빌드 및 실행
