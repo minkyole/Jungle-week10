@@ -32,6 +32,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[Depth · GBuffer] --> B[데칼 박스 프러스텀 컬링]
     B --> C[깊이로 월드 위치 복원<br/>데칼 공간 투영]
